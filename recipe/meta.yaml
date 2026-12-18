@@ -3,7 +3,7 @@
 
 package:
   name: r-hdf5r
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -14,7 +14,7 @@ source:
     - patches/0001-minimal-libs-ucrt.patch
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
